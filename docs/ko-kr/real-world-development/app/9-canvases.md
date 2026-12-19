@@ -74,9 +74,9 @@ Tailspin Toys에는 데이터베이스를 살펴보는 캔버스가 이미 포�
 1. 동일한 세션에서 `/create-canvas`를 입력한 다음 만들려는 캔버스를 설명합니다.
 
    ```plaintext
-   Create a Kanban triage canvas for this repo's open issues and save it under .github/extensions/. Highlight the three issues you'd prioritize and explain why, with the rest below. Include summaries and links.
+   이 리포지토리의 열린 이슈를 위한 Kanban 분류 캔버스를 만들고 .github/extensions/ 아래에 저장합니다. 우선순위를 둘 세 가지 이슈를 강조하고 그 이유를 설명하며 나머지 이슈는 아래에 나열합니다. 요약과 링크를 포함합니다.
 
-   Give each card an "Add to current context" action that adds the issue details without starting work or changing the issue. Make it keyboard-accessible and open it so I can try it.
+   각 카드에 이슈 세부 정보를 작업을 시작하거나 이슈를 변경하지 않고 추가하는 "Add to current context" 동작을 제공합니다. 키보드로 접근할 수 있게 만들고 제가 시험할 수 있도록 엽니다.
    ```
 
 Copilot은 `.github/extensions` 아래에 캔버스 확장을 만들고 앱의 오른쪽 패널에 공유 화면을 엽니다. 생성된 확장은 단순한 시각적 산출물이 아니라 실행 가능한 리포지토리 콘텐츠이므로 다음으로 파일과 동작을 살펴봅니다.

@@ -85,7 +85,7 @@ Canvas는 Backer Concierge를 기존 모델 배포에 연결하는 코드, 폴�
 9. Agent Inspector에서 **카탈로그에 근거한 추천**을 테스트합니다.
 
     ```text
-    I love puzzle games about tracking down bugs. What should I back?
+    버그 추적 퍼즐 게임을 좋아합니다. 어떤 게임을 후원해야 할까요?
     ```
 
     예상 결과: 카탈로그에 실제로 존재하는 게임만 언급하고 각 게임에 대해 올바른 정보를 사용합니다.
@@ -103,7 +103,7 @@ Canvas는 Backer Concierge를 기존 모델 배포에 연결하는 코드, 폴�
 11. **카탈로그 외 게임 요청에 대한 대응**을 테스트합니다.
 
     ```text
-    Do you have Wingspan? If not, what's the closest thing you've got?
+    Wingspan이 있나요? 없다면 가장 가까운 게임은 무엇인가요?
     ```
 
     예상 결과: 카탈로그에 Wingspan이 없다고 밝히고, 외부 지식으로 이 게임을 설명하지 않으며, 실제 Tailspin 게임을 안내합니다.
@@ -119,7 +119,7 @@ Canvas는 Backer Concierge를 기존 모델 배포에 연결하는 코드, 폴�
 13. **순위 정확성**을 테스트합니다.
 
     ```text
-    What are your three highest rated games?
+    별점이 가장 높은 게임 세 가지는 무엇인가요?
     ```
 
     예상 결과: 카탈로그에서 평점이 가장 높은 게임 세 개를 올바른 순서와 평점으로 반환합니다.
@@ -127,11 +127,11 @@ Canvas는 Backer Concierge를 기존 모델 배포에 연결하는 코드, 폴�
 14. 동일한 대화에서 다음 프롬프트를 보내 **대화 연속성**을 테스트합니다.
 
     ```text
-    Show me two highly rated strategy games.
+    별점이 높은 전략 게임 두 가지를 보여 주세요.
     ```
 
     ```text
-    Which of those has the higher rating?
+    그중 별점이 더 높은 게임은 무엇인가요?
     ```
 
     예상 결과: 두 번째 응답은 첫 번째 응답의 두 게임만 언급하고 카탈로그 평점을 올바르게 비교합니다.
